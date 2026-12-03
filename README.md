@@ -84,10 +84,10 @@ Project Details	Information
 2️⃣ Week	04
 3️⃣ Project:	MEDIROZA GENERAL HOSPITAL - Penetration Testing Report
 4️⃣ Repository:	GitHub
-👤 Author
-Mohammed Sufiyan Ahmed
 
-Cybersecurity Intern | Networkwalks | Batch B084
+               👤 Author
+            Mohammed Sufiyan Ahmed
+   Cybersecurity Intern | Networkwalks | Batch B084
 
 
 
